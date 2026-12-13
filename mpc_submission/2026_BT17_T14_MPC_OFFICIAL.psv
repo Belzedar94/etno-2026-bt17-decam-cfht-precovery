@@ -1,0 +1,19 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name D. Jimenez Alba
+# observers
+! name D. Jimenez Alba
+# measurers
+! name D. Jimenez Alba
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival T14 precovery of 2026 BT17 (6-opposition, 11.17-yr arc; Gaia3 WCS; exact UTC exposure midpoints; pending SARC pre-approval).
+provID      |trkSub |mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|remarks
+2026 BT17   |BT17CA | CCD|T14|2018-12-09T15:13:40.9Z  | 146.637490|  -8.010937| 0.15|  0.15|Gaia3 |23.63| 0.15 |   r|exp=2360418 ccd=ccd22 snr=8.4
+2026 BT17   |BT17CA | CCD|T14|2018-12-09T15:15:52.7Z  | 146.637509|  -8.010907| 0.15|  0.15|Gaia3 |23.97| 0.15 |   r|exp=2360419 ccd=ccd22 snr=6.9
+2026 BT17   |BT17CA | CCD|T14|2018-12-09T15:18:04.8Z  | 146.637497|  -8.010889| 0.15|  0.15|Gaia3 |23.68| 0.15 |   r|exp=2360420 ccd=ccd22 snr=7.6

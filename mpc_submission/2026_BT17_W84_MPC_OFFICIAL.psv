@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name D. Jimenez Alba
+# observers
+! name D. Jimenez Alba
+# measurers
+! name D. Jimenez Alba
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival W84 precovery of 2026 BT17 (6-opposition, 11.17-yr arc; Gaia3 WCS; exact UTC exposure midpoints; pending SARC pre-approval).
+provID      |trkSub |mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|remarks
+2026 BT17   |BT17WA | CCD|W84|2015-02-18T00:48:41.9Z  | 138.591238|  -7.105463| 0.15|  0.15|Gaia3 |23.84| 0.15 |   g|exp=411228 ccd=N27 snr=4.7
+2026 BT17   |BT17WA | CCD|W84|2015-02-18T00:50:36.5Z  | 138.591205|  -7.105430| 0.15|  0.15|Gaia3 |23.48| 0.15 |   r|exp=411229 ccd=N27 snr=7.9
+2026 BT17   |BT17WA | CCD|W84|2015-02-18T00:52:30.4Z  | 138.591242|  -7.105448| 0.15|  0.15|Gaia3 |24.14| 0.15 |   g|exp=411230 ccd=N27 snr=4.0
+2026 BT17   |BT17WA | CCD|W84|2015-02-18T02:30:13.1Z  | 138.590022|  -7.104845| 0.15|  0.15|Gaia3 |23.67| 0.15 |   g|exp=411280 ccd=N27 snr=6.9
+2026 BT17   |BT17WB | CCD|W84|2015-02-19T00:43:43.0Z  | 138.573663|  -7.097614| 0.15|  0.15|Gaia3 |23.55| 0.15 |   r|exp=411630 ccd=N27 snr=4.8
+2026 BT17   |BT17WB | CCD|W84|2015-02-19T00:45:38.3Z  | 138.573716|  -7.097583| 0.15|  0.15|Gaia3 |23.88| 0.15 |   g|exp=411631 ccd=N27 snr=4.7
+2026 BT17   |BT17WC | CCD|W84|2015-02-20T00:40:25.3Z  | 138.556258|  -7.089633| 0.15|  0.15|Gaia3 |23.88| 0.15 |   r|exp=412033 ccd=N27 snr=4.2
+2026 BT17   |BT17WD | CCD|W84|2018-02-13T05:40:10.4Z  | 144.018089|  -7.769298| 0.15|  0.15|Gaia3 |     |      |   g|exp=720825 ccd=S8 snr=3.8
+2026 BT17   |BT17WE | CCD|W84|2018-02-25T01:42:24.0Z  | 143.809296|  -7.678093| 0.15|  0.15|Gaia3 |     |      |   z|exp=725094 ccd=S18 snr=5.7
+2026 BT17   |BT17WF | CCD|W84|2020-02-06T07:08:44.8Z  | 147.656474|  -8.191239| 0.15|  0.15|Gaia3 |23.16| 0.15 |   i|exp=930685 ccd=N28 snr=5.1
+2026 BT17   |BT17WG | CCD|W84|2021-03-01T07:04:22.5Z  | 148.973687|  -8.195224| 0.15|  0.15|Gaia3 |23.43| 0.15 |   i|exp=970164 ccd=N12 snr=4.7
+2026 BT17   |BT17WH | CCD|W84|2021-03-21T03:08:27.1Z  | 148.664136|  -8.005474| 0.15|  0.15|Gaia3 |23.76| 0.15 |   i|exp=975258 ccd=N7 snr=4.1
